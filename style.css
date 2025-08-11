@@ -1,0 +1,92 @@
+/* root */
+:root{
+  --primary-color:#ffbe0b;
+  --secondary-color:#3a0ca3;
+  --bag-dark:#0f0f1a;
+  --bg-light:#ffffff;
+}
+/* body */
+body{
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-dark);
+  color:white;
+}
+
+/* Navbar */
+.navbar{
+  backdrop-filter: blur(10px);
+  background: rgba(15, 15, 26, 0.8) !important;
+} 
+/* Hero Section */
+.hero{
+  background: url("https://images.unsplash.com/photo-1547658719-da2b51169166") center/cover no-repeat;
+  height: 70vh;
+  position: relative;
+  padding: 150px 0;
+  text-align: center;
+  color: white;
+}
+.hero::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content{
+  position: relative;
+  z-index: 2;
+}
+.hero h1 span{
+  background: linear-gradient(90deg, var(--primary-color), #ff006e);
+  background-clip: text;
+  color: transparent;
+}
+/* Glassmorphism Sections */
+.glass-box{
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+.profile-img{
+  width: 280px;
+  height: 350px;
+  object-fit: cover;
+  object-position: top;
+}
+/* Cards Hover */
+.card{
+  border: none !important;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card>img{
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  object-position: 10%;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+.projects{
+  background-color: rgba(128, 128, 128, 0.722);
+}
+/* footer */
+footer{
+  background: rgba(0,0,0,0.8);
+  padding: 20px 0;
+}
+footer a{
+  font-size: 18px;
+  margin: 0 10px;
+  transition: all 0.3s;
+}
+footer a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px var(--primary-color);
+}
+
+
+ 
