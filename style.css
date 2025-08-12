@@ -17,6 +17,24 @@ body{
   backdrop-filter: blur(10px);
   background: rgba(15, 15, 26, 0.8) !important;
 } 
+.nav-link {
+  transition: all 0.3s, transform 0.3s;
+}
+.nav-link:hover {
+  color: var(--primary-color);
+  transform: translateY(-2px);
+}
+.nav-link.active {
+  color: var(--primary-color) !important;
+  font-weight: bold;
+}
+.btn {
+  transition: transform 0.3s ease;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
 /* Hero Section */
 .hero{
   background: url("https://images.unsplash.com/photo-1547658719-da2b51169166") center/cover no-repeat;
@@ -89,4 +107,9 @@ footer a:hover {
 }
 
 
- 
+
+
+
+
+
+
