@@ -1,3 +1,6 @@
+*{
+  scroll-behavior: smooth;
+}
 /* root */
 :root{
   --primary-color:#ffbe0b;
