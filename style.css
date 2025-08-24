@@ -22,7 +22,22 @@ body{
 } 
 .nav-link {
   transition: all 0.3s, transform 0.3s;
+  position: relative;
 }
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--primary-color);
+  transition: width 0.3s ease-in-out;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
 .nav-link:hover {
   color: var(--primary-color);
   transform: translateY(-2px);
@@ -32,8 +47,13 @@ body{
   font-weight: bold;
 }
 .btn {
-  transition: transform 0.3s ease;
+  transition: transform 0.5s ease;
 }
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5) inset;
+}
+
 .btn:hover {
   transform: scale(1.05);
 }
@@ -93,7 +113,8 @@ body{
 }
 .projects{
   background-color: rgba(128, 128, 128, 0.722);
-}
+ }
+
 /* footer */
 footer{
   background: rgba(0,0,0,0.8);
